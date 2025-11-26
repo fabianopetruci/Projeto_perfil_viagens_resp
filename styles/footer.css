@@ -1,0 +1,46 @@
+/* ====  FOOTER  ==== */
+footer.container {
+    padding: 2rem; /* 32px */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem; /* 16px */
+    text-align: center;
+}
+
+/* texto "Travelgram © 2024" */
+footer.container > span {
+    font: var(--fw-base) var(--fs-base)/1.7 var(--ff-sans);
+}
+
+/* bloco dos termos */
+footer.container .terms {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem; /* 20px entre os links */
+}
+
+/* tirar qualquer margem estranha dos spans internos */
+footer.container .terms span {
+    margin: 0;
+}
+
+/* links */
+footer.container .terms a {
+    font: var(--fw-base) var(--fs-base)/1.7 var(--ff-sans);
+}
+
+/* ====  MEDIA QUERIES  ==== */
+@media (width >= 80em) {
+    footer.container {
+        flex-direction: row;
+        justify-content: space-between;  /* texto à esquerda, termos à direita */
+        align-items: center;
+        text-align: left;                /* texto do copyright alinhado à esquerda */
+    }
+
+    footer.container .terms {
+        justify-content: flex-end;       /* links grudam no lado direito do container */
+    }
+}
