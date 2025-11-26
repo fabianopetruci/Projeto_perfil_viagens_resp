@@ -75,6 +75,11 @@ img {
     display: inline-block;
 }
 
+/*====  FUNDO NAV/HEADER  ====*/
+.bg-surface-color {
+    background-color: var(--surface-color);
+}
+
 /*====  MEDIA QUERIES  ====*/
 @media (width >= 80em) {
     :root {
