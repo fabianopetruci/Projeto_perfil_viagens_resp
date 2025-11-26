@@ -1,0 +1,35 @@
+/* ====  CONTAINER  ==== */
+.container {
+    --max-width: 22.5rem; /* 360px */
+    width: min(var(--max-width), 100% - var(--px-lg) * 2);
+    margin-inline: auto;
+}
+
+/* ====  PADDINGS  ==== */
+.py-base {
+    padding-block: var(--py-base);
+}
+
+.py-lg {
+    padding-block: var(--py-lg);
+}
+
+.px-lg {
+    padding-inline: var(--px-lg);
+}
+
+/* ====  VISIBILIDADE APENAS DESKTOP  ==== */
+.desktop-only {
+    display: none;
+}
+
+/* ====  MEDIA QUERIES  ==== */
+@media (width >=80em) {
+    .container {
+        --max-width: 80rem;
+    }
+
+    .desktop-only {
+        display: initial;
+    }
+}

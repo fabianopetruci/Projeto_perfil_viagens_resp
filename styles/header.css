@@ -1,0 +1,13 @@
+/* ====  GERAL HEADER  ==== */
+header {
+    padding-block: 2rem;
+
+    font: var(--fw-base) var(--fs-base)/1.7;
+}
+
+/* ====  CONTAINER HEADER  ==== */
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
