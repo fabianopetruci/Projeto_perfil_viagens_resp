@@ -1,0 +1,26 @@
+/*====  MAIN  ====*/
+main {
+    display: flex;
+    flex-wrap: wrap;
+    padding-block: 1rem; /*16px */
+    gap: 1rem;
+    justify-content: center;
+
+    & img {
+        width: 20.5rem;  /* 328px */
+        height: 20.5rem; /* 328px */
+        object-fit: cover;
+    }
+}
+
+/* ====  MEDIA QUERIES  ==== */
+@media(width >= 80em) {
+    & main {
+        gap: 1.5rem; /*24px */
+
+        & img {
+            width: 17.875rem; /* 286px */
+            height: 17.875rem; /* 286px */
+        }
+    }
+}
